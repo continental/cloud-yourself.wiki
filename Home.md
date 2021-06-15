@@ -4,8 +4,8 @@ Cloud Yourself is a self service portal with an automation backend and correspon
 
 There are currently two capabilities in focus of Cloud Yourself:
 
-**1. Self Service** - With the Self Service capability Cloud Yourself allows enterprise employees to create, modify and delete cloud resources in a managed environment which ensures that guardrails of the company are always met.
+**1. [Self Service](./../capability-self-service)** - With the Self Service capability Cloud Yourself allows enterprise employees to create, modify and delete cloud resources in a managed environment which ensures that guardrails of the company are always met.
    
-**2. Distributed Billing** - With the Distributed Billing capability Cloud Yourself automates the distibution of costs to internal cost centers accoarding to the costs-by-cause principle.
+**2. [Distributed Billing](./../capability-distributed-billing)** - With the Distributed Billing capability Cloud Yourself automates the distibution of costs to internal cost centers accoarding to the costs-by-cause principle.
 
 
