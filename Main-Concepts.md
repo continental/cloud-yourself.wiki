@@ -12,14 +12,15 @@ The system defines the term of a Cloud Account as a repository containing native
 # Managed Resources
 The system provides the concept of Managed Resources. Managed Resources are preconfigured templates for cloud resources or a collection of cloud resources which a user can easily deploy and that can be easily be integreated into the enterprise infrastructure. Typicaly such managed resources should also already be approved by the enterprise data protection, cybersecurity and/or compliance departments. By approving the templates for Managed Resources in advance the company can save work time for their emplyees because no spaparate approval process is necessary for such resources after deployment. Cloud Yourself takes care about such Managed Resources, makes sure those resources are repeatable deployed with the very same settings as in the template and prevents wrong configuration by the employees by applying proper access rights.
 
-Examples of managed resources:
+_Examples of managed resources:_
 
-Storage for strictly confidential data
-An enterprise has special requirements to a cloud storage account so that it may contain strictly confidential data (e.g. Encryption, Key Length, etc.).
-Virtual Machine
-An enterprise has special requiremnts for a virtual machine to be able to integrate it into their active directory.
-Network
-An enterprise has special requirements for a virtual network (or a VPC in case of AWS) to be able to link it to the enterprise WAN. (e.g. no bridge to a public IP can be buid).
+1. Storage for strictly confidential data
+* An enterprise has special requirements to a cloud storage account so that it may contain strictly confidential data (e.g. Encryption, Key Length, etc.).
+2. Virtual Machine
+* An enterprise has special requiremnts for a virtual machine to be able to integrate it into their active directory.
+3. Network
+* An enterprise has special requirements for a virtual network (or a VPC in case of AWS) to be able to link it to the enterprise WAN. (e.g. no bridge to a public IP can be buid).
+
 With Manged Resources you can set those settings in a native cloud provider template (e.g. ARM template in case of Azure) let them deploy through Cloud Yourself in a repeatalbe and deterministic way. If supported by the cloud provider, Cloud Yourself can not only deploy resources but also constraints or policies. For instance, if you want to prevent public IP addresses in accounts wich contain a network connection to your WAN, Cloud Yourself is able to deploy not only the template but also a set of correspondig constraints (e.g. Policies in case of Azure).
 
 # As open as Possible
