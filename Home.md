@@ -8,4 +8,4 @@ There are currently two capabilities in focus of Cloud Yourself:
    
 **2. [Distributed Billing](./capability-distributed-billing)** - With the Distributed Billing capability Cloud Yourself automates the distibution of costs to internal cost centers accoarding to the costs-by-cause principle.
 
-
+To realize the capabilities Cloud Yourself builds up on some common **[Main Concepts](./main-concepts)** which are followed throughout the entire system.
